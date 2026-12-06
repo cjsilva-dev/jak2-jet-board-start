@@ -995,7 +995,8 @@
      )
     (((game-task-node-command sub-board))
      ;; JET-BOARD START: stadium-board1-done would hand the board back to Keira until the Haven
-     ;; Forest scouts mission. Jak keeps it (see update-task-masks above).
+     ;; Forest scouts mission. Jak keeps it (see update-task-masks above), so this case is empty
+     ;; on purpose.
      )
     (((game-task-node-command add-gun-red))
      (logior! (-> *game-info* features) (game-feature gun gun-red))

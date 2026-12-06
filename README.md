@@ -21,7 +21,7 @@ Nothing is required of the player. There are no settings.
 
 ## How it is done
 
-Three small changes in `goal_src/jak2/`:
+Four small changes in two files of `goal_src/jak2/`:
 
 - `engine/game/task/task-control.gc` — the game rebuilds its feature flags from the task graph on
   every new game, loaded save and death (`update-task-masks`); the `board` feature is now part of the

@@ -55,5 +55,5 @@ body:
       label: Game log (especially for crashes)
       description: |
         Drag the newest log file in here. It's in your OpenGOAL install folder (the one you picked in the launcher):
-        `features/jak2/mods/<source name>/jet-board-start/data/log/`
+        `features/jak2/mods/Dark Flight & True Flight/jet-board-start/data/log/`
         If the mod failed to install or build, the launcher's own logs help instead: Linux/Steam Deck `~/.local/share/OpenGOAL-Launcher/logs`, Windows `%APPDATA%\OpenGOAL-Launcher\logs`.
