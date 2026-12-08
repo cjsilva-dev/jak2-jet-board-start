@@ -42,6 +42,7 @@ packs are not part of it; install your favourite pack through the OpenGOAL launc
 
 ## Credits
 
+- The code was written by Claude (Anthropic's AI model). cjsilva-dev designed and directed the mod and play-tested it.
 - Built on the [OG-Mod-Base](https://github.com/OpenGOAL-Mods/OG-Mod-Base) template and the
   [OpenGOAL](https://github.com/open-goal/jak-project) project.
 - *Jak II* © Naughty Dog / Sony Interactive Entertainment. This is a fan project.
